@@ -11,8 +11,8 @@ my field.
 ## Featured work
 
 - **[dynamic-meteorology](https://github.com/linen9662-cyber/dynamic-meteorology)**
-  — A line-by-line audited dynamic-meteorology knowledge framework (167
-  errors found and fixed) plus seven ERA5 data-validation studies:
+  — A line-by-line audited dynamic-meteorology knowledge framework plus seven
+  ERA5 data-validation studies:
   geostrophic balance holds to ~15–20% in the midlatitude free troposphere;
   the real Ekman turning angle is 10–20°, not 45°; synoptic Rossby waves
   match c = U − β/k² within ~1 m/s while long waves do not; the Arctic is
